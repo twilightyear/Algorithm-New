@@ -28,5 +28,5 @@ for i in range(9):
     continue
   break
 
-print(sorted(arr))
+print(*sorted(arr), sep='\n')
 ```
